@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#1a1a3e"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ffb783"/>
+      <stop offset="100%" style="stop-color:#c0c1ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="12" fill="url(#bg3)"/>
+  <rect x="20" y="20" width="360" height="260" rx="8" fill="none" stroke="url(#accent3)" stroke-width="1" opacity="0.3"/>
+  <rect x="170" y="60" width="60" height="60" fill="none" stroke="#ffb783" stroke-width="1.5" rx="8" opacity="0.6"/>
+  <text x="200" y="100" font-family="system-ui" font-size="26" fill="#ffb783" text-anchor="middle">◆</text>
+  <text x="200" y="160" font-family="system-ui" font-size="17" font-weight="bold" fill="white" text-anchor="middle">Best Instructor Award</text>
+  <text x="200" y="185" font-family="system-ui" font-size="11" fill="#888" text-anchor="middle">Technical Mentoring & Knowledge Sharing</text>
+  <line x1="120" y1="210" x2="280" y2="210" stroke="url(#accent3)" stroke-width="1" opacity="0.4"/>
+  <text x="200" y="235" font-family="system-ui" font-size="10" fill="#666" text-anchor="middle">2023 · Company Name</text>
+  <text x="200" y="265" font-family="monospace" font-size="8" fill="#444" text-anchor="middle">REPLACE WITH YOUR CERTIFICATE</text>
+</svg>

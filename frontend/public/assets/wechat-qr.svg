@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <rect width="200" height="200" rx="16" fill="#1e1e2d"/>
+  <rect x="40" y="40" width="120" height="120" rx="8" fill="#07c160" opacity="0.2"/>
+  <text x="100" y="95" text-anchor="middle" font-family="Arial" font-size="14" fill="#07c160">WeChat</text>
+  <text x="100" y="115" text-anchor="middle" font-family="Arial" font-size="12" fill="#908fa0">QR Code</text>
+</svg>
