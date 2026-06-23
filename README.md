@@ -2,7 +2,7 @@
 
 > A modern personal portfolio with **built-in AI assistant**, blog system, and stunning animations.
 
-[![CI](https://github.com/your-username/portfolio-template/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/portfolio-template/actions/workflows/ci.yml)
+[![CI](https://github.com/StevenTsai/Portfolio-Template/actions/workflows/ci.yml/badge.svg)](https://github.com/StevenTsai/Portfolio-Template/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org/)
 
@@ -57,7 +57,7 @@ npm run dev
 ### Install
 
 ```bash
-git clone https://github.com/your-username/portfolio-template.git
+git clone https://github.com/StevenTsai/Portfolio-Template.git
 cd portfolio-template
 npm install
 ```

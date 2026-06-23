@@ -33,7 +33,7 @@ Thank you for your interest in contributing! This document provides guidelines a
 
 ```bash
 # Clone your fork
-git clone https://github.com/your-username/portfolio-template.git
+git clone https://github.com/StevenTsai/Portfolio-Template.git
 cd portfolio-template/frontend
 
 # Install dependencies
